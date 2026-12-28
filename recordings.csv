@@ -1,0 +1,506 @@
+File,Person_ID,Age,Gender,Activity,Seconds,Original_Hz,Resampled,Flag
+CLASS_P002_sitting_standing_1.csv,P002,25,Male,sitting_standing,738.0,50,no,mean removed per 3 s window
+CLASS_P003_sitting_standing_1.csv,P003,29,Female,sitting_standing,540.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_1.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_2.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_3.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_4.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_5.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_6.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_7.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_8.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_9.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_10.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_11.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_12.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P004_sitting_standing_13.csv,P004,56,Female,sitting_standing,3.0,50,no,mean removed per 3 s window
+CLASS_P005_sitting_standing_1.csv,P005,24,Male,sitting_standing,29.96,210,yes,OK
+CLASS_P005_sitting_standing_2.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P005_sitting_standing_3.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_4.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_5.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P005_sitting_standing_6.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_7.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P005_sitting_standing_8.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P005_sitting_standing_9.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_10.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_11.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_12.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_13.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_14.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_15.csv,P005,24,Male,sitting_standing,29.98,210,yes,OK
+CLASS_P005_sitting_standing_16.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P005_sitting_standing_17.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P005_sitting_standing_18.csv,P005,24,Male,sitting_standing,29.9,210,yes,OK
+CLASS_P005_sitting_standing_19.csv,P005,24,Male,sitting_standing,29.88,210,yes,OK
+CLASS_P006_sitting_standing_1.csv,P006,24,Female,sitting_standing,1038.38,122,yes,OK
+CLASS_P007_sitting_standing_1.csv,P007,21,Female,sitting_standing,3.08,125,yes,OK
+CLASS_P007_sitting_standing_2.csv,P007,21,Female,sitting_standing,3.18,125,yes,OK
+CLASS_P007_sitting_standing_3.csv,P007,21,Female,sitting_standing,3.08,125,yes,OK
+CLASS_P007_sitting_standing_4.csv,P007,21,Female,sitting_standing,3.14,125,yes,OK
+CLASS_P007_sitting_standing_5.csv,P007,21,Female,sitting_standing,2.84,125,yes,OK
+CLASS_P007_sitting_standing_6.csv,P007,21,Female,sitting_standing,2.66,125,yes,OK
+CLASS_P007_sitting_standing_7.csv,P007,21,Female,sitting_standing,3.46,125,yes,OK
+CLASS_P007_sitting_standing_8.csv,P007,21,Female,sitting_standing,2.94,125,yes,OK
+CLASS_P007_sitting_standing_9.csv,P007,21,Female,sitting_standing,2.82,125,yes,OK
+CLASS_P007_sitting_standing_10.csv,P007,21,Female,sitting_standing,4.44,125,yes,OK
+CLASS_P007_sitting_standing_11.csv,P007,21,Female,sitting_standing,3.8,125,yes,OK
+CLASS_P007_sitting_standing_12.csv,P007,21,Female,sitting_standing,3.6,125,yes,OK
+CLASS_P007_sitting_standing_13.csv,P007,21,Female,sitting_standing,3.44,125,yes,OK
+CLASS_P007_sitting_standing_14.csv,P007,21,Female,sitting_standing,3.76,125,yes,OK
+CLASS_P007_sitting_standing_15.csv,P007,21,Female,sitting_standing,3.26,125,yes,OK
+CLASS_P007_sitting_standing_16.csv,P007,21,Female,sitting_standing,2.94,125,yes,OK
+CLASS_P007_sitting_standing_17.csv,P007,21,Female,sitting_standing,2.92,125,yes,OK
+CLASS_P007_sitting_standing_18.csv,P007,21,Female,sitting_standing,2.88,125,yes,OK
+CLASS_P007_sitting_standing_19.csv,P007,21,Female,sitting_standing,2.62,125,yes,OK
+CLASS_P007_sitting_standing_20.csv,P007,21,Female,sitting_standing,2.64,125,yes,OK
+CLASS_P007_sitting_standing_21.csv,P007,21,Female,sitting_standing,3.02,125,yes,OK
+CLASS_P007_sitting_standing_22.csv,P007,21,Female,sitting_standing,3.52,125,yes,OK
+CLASS_P007_sitting_standing_23.csv,P007,21,Female,sitting_standing,2.9,125,yes,OK
+CLASS_P007_sitting_standing_24.csv,P007,21,Female,sitting_standing,3.04,125,yes,OK
+CLASS_P007_sitting_standing_25.csv,P007,21,Female,sitting_standing,2.58,125,yes,OK
+CLASS_P007_sitting_standing_26.csv,P007,21,Female,sitting_standing,3.5,125,yes,OK
+CLASS_P007_sitting_standing_27.csv,P007,21,Female,sitting_standing,3.8,125,yes,OK
+CLASS_P007_sitting_standing_28.csv,P007,21,Female,sitting_standing,18.18,125,yes,OK
+CLASS_P007_sitting_standing_29.csv,P007,21,Female,sitting_standing,54.94,125,yes,OK
+CLASS_P007_sitting_standing_30.csv,P007,21,Female,sitting_standing,32.32,125,yes,OK
+CLASS_P007_sitting_standing_31.csv,P007,21,Female,sitting_standing,2.68,125,yes,OK
+CLASS_P007_sitting_standing_32.csv,P007,21,Female,sitting_standing,3.18,125,yes,OK
+CLASS_P007_sitting_standing_33.csv,P007,21,Female,sitting_standing,17.2,125,yes,gap: cut there
+CLASS_P007_sitting_standing_34.csv,P007,21,Female,sitting_standing,17.14,125,yes,gap: cut there
+CLASS_P007_sitting_standing_35.csv,P007,21,Female,sitting_standing,2.58,125,yes,OK
+CLASS_P007_sitting_standing_36.csv,P007,21,Female,sitting_standing,11.16,125,yes,OK
+CLASS_P007_sitting_standing_37.csv,P007,21,Female,sitting_standing,3.1,125,yes,gap: cut there
+CLASS_P007_sitting_standing_38.csv,P007,21,Female,sitting_standing,10.02,125,yes,gap: cut there
+CLASS_P007_sitting_standing_39.csv,P007,21,Female,sitting_standing,2.76,125,yes,gap: cut there
+CLASS_P007_sitting_standing_40.csv,P007,21,Female,sitting_standing,3.0,125,yes,gap: cut there
+CLASS_P007_sitting_standing_41.csv,P007,21,Female,sitting_standing,2.76,125,yes,gap: cut there
+CLASS_P007_sitting_standing_42.csv,P007,21,Female,sitting_standing,2.78,125,yes,gap: cut there
+CLASS_P007_sitting_standing_43.csv,P007,21,Female,sitting_standing,2.76,125,yes,gap: cut there
+CLASS_P007_sitting_standing_44.csv,P007,21,Female,sitting_standing,2.72,125,yes,OK
+CLASS_P007_sitting_standing_45.csv,P007,21,Female,sitting_standing,3.26,125,yes,OK
+CLASS_P007_sitting_standing_46.csv,P007,21,Female,sitting_standing,5.38,125,yes,OK
+CLASS_P007_sitting_standing_47.csv,P007,21,Female,sitting_standing,5.36,125,yes,gap: cut there
+CLASS_P007_sitting_standing_48.csv,P007,21,Female,sitting_standing,5.36,125,yes,gap: cut there
+CLASS_P007_sitting_standing_49.csv,P007,21,Female,sitting_standing,3.4,125,yes,gap: cut there
+CLASS_P007_sitting_standing_50.csv,P007,21,Female,sitting_standing,5.36,125,yes,gap: cut there
+CLASS_P007_sitting_standing_51.csv,P007,21,Female,sitting_standing,3.34,125,yes,gap: cut there
+CLASS_P007_sitting_standing_52.csv,P007,21,Female,sitting_standing,2.68,125,yes,gap: cut there
+CLASS_P007_sitting_standing_53.csv,P007,21,Female,sitting_standing,3.08,125,yes,OK
+CLASS_P007_sitting_standing_54.csv,P007,21,Female,sitting_standing,6.16,125,yes,gap: cut there
+CLASS_P007_sitting_standing_55.csv,P007,21,Female,sitting_standing,2.62,125,yes,gap: cut there
+CLASS_P007_sitting_standing_56.csv,P007,21,Female,sitting_standing,6.16,125,yes,gap: cut there
+CLASS_P007_sitting_standing_57.csv,P007,21,Female,sitting_standing,6.16,125,yes,gap: cut there
+CLASS_P007_sitting_standing_58.csv,P007,21,Female,sitting_standing,6.16,125,yes,gap: cut there
+CLASS_P007_sitting_standing_59.csv,P007,21,Female,sitting_standing,2.7,125,yes,gap: cut there
+CLASS_P007_sitting_standing_60.csv,P007,21,Female,sitting_standing,3.08,125,yes,gap: cut there
+CLASS_P007_sitting_standing_61.csv,P007,21,Female,sitting_standing,5.12,125,yes,gap: cut there
+CLASS_P007_sitting_standing_62.csv,P007,21,Female,sitting_standing,5.12,125,yes,gap: cut there
+CLASS_P007_sitting_standing_63.csv,P007,21,Female,sitting_standing,3.64,125,yes,gap: cut there
+CLASS_P007_sitting_standing_64.csv,P007,21,Female,sitting_standing,5.12,125,yes,gap: cut there
+CLASS_P007_sitting_standing_65.csv,P007,21,Female,sitting_standing,2.86,125,yes,gap: cut there
+CLASS_P007_sitting_standing_66.csv,P007,21,Female,sitting_standing,5.06,125,yes,gap: cut there
+CLASS_P007_sitting_standing_67.csv,P007,21,Female,sitting_standing,3.02,125,yes,OK
+CLASS_P007_sitting_standing_68.csv,P007,21,Female,sitting_standing,6.0,125,yes,gap: cut there
+CLASS_P007_sitting_standing_69.csv,P007,21,Female,sitting_standing,6.0,125,yes,gap: cut there
+CLASS_P007_sitting_standing_70.csv,P007,21,Female,sitting_standing,3.48,125,yes,gap: cut there
+CLASS_P007_sitting_standing_71.csv,P007,21,Female,sitting_standing,6.0,125,yes,gap: cut there
+CLASS_P007_sitting_standing_72.csv,P007,21,Female,sitting_standing,6.0,125,yes,gap: cut there
+CLASS_P007_sitting_standing_73.csv,P007,21,Female,sitting_standing,13.06,125,yes,OK
+CLASS_P007_sitting_standing_74.csv,P007,21,Female,sitting_standing,21.74,125,yes,gap: cut there
+CLASS_P007_sitting_standing_75.csv,P007,21,Female,sitting_standing,8.68,125,yes,gap: cut there
+CLASS_P007_sitting_standing_76.csv,P007,21,Female,sitting_standing,19.1,125,yes,OK
+CLASS_P007_sitting_standing_77.csv,P007,21,Female,sitting_standing,3.04,125,yes,gap: cut there
+CLASS_P007_sitting_standing_78.csv,P007,21,Female,sitting_standing,31.84,125,yes,gap: cut there
+CLASS_P007_sitting_standing_79.csv,P007,21,Female,sitting_standing,12.72,125,yes,gap: cut there
+CLASS_P007_sitting_standing_80.csv,P007,21,Female,sitting_standing,3.26,125,yes,OK
+CLASS_P007_sitting_standing_81.csv,P007,21,Female,sitting_standing,4.22,125,yes,OK
+CLASS_P007_sitting_standing_82.csv,P007,21,Female,sitting_standing,2.6,125,yes,OK
+CLASS_P007_sitting_standing_83.csv,P007,21,Female,sitting_standing,2.72,125,yes,OK
+CLASS_P007_sitting_standing_84.csv,P007,21,Female,sitting_standing,3.04,125,yes,OK
+CLASS_P007_sitting_standing_85.csv,P007,21,Female,sitting_standing,4.4,125,yes,OK
+CLASS_P007_sitting_standing_86.csv,P007,21,Female,sitting_standing,2.94,125,yes,OK
+CLASS_P007_sitting_standing_87.csv,P007,21,Female,sitting_standing,4.52,125,yes,OK
+CLASS_P007_sitting_standing_88.csv,P007,21,Female,sitting_standing,3.98,125,yes,OK
+CLASS_P007_sitting_standing_89.csv,P007,21,Female,sitting_standing,2.58,125,yes,OK
+CLASS_P007_sitting_standing_90.csv,P007,21,Female,sitting_standing,3.36,125,yes,OK
+CLASS_P007_sitting_standing_91.csv,P007,21,Female,sitting_standing,4.54,125,yes,OK
+CLASS_P007_sitting_standing_92.csv,P007,21,Female,sitting_standing,3.4,125,yes,OK
+CLASS_P007_sitting_standing_93.csv,P007,21,Female,sitting_standing,3.2,125,yes,OK
+CLASS_P007_sitting_standing_94.csv,P007,21,Female,sitting_standing,4.34,125,yes,OK
+CLASS_P007_sitting_standing_95.csv,P007,21,Female,sitting_standing,2.74,125,yes,OK
+CLASS_P007_sitting_standing_96.csv,P007,21,Female,sitting_standing,2.62,125,yes,OK
+CLASS_P007_sitting_standing_97.csv,P007,21,Female,sitting_standing,3.3,125,yes,OK
+CLASS_P007_sitting_standing_98.csv,P007,21,Female,sitting_standing,3.0,125,yes,OK
+CLASS_P008_sitting_standing_1.csv,P008,48,Female,sitting_standing,91.44,101,yes,OK
+CLASS_P009_sitting_standing_1.csv,P009,17,Male,sitting_standing,62.78,101,yes,OK
+CLASS_P010_sitting_standing_1.csv,P010,11,Male,sitting_standing,140.34,101,yes,OK
+CLASS_P011_sitting_standing_1.csv,P011,14,Male,sitting_standing,60.02,101,yes,OK
+CLASS_P012_sitting_standing_1.csv,P012,44,Female,sitting_standing,84.62,101,yes,OK
+CLASS_P013_sitting_standing_1.csv,P013,10,Female,sitting_standing,54.98,101,yes,OK
+CLASS_P014_sitting_standing_1.csv,P014,40,Female,sitting_standing,123.86,101,yes,OK
+CLASS_P013_sitting_standing_2.csv,P013,10,Female,sitting_standing,53.42,101,yes,OK
+CLASS_P015_sitting_standing_1.csv,P015,15,Male,sitting_standing,134.04,101,yes,OK
+CLASS_P016_sitting_standing_1.csv,P016,74,Female,sitting_standing,49.66,101,yes,OK
+CLASS_P017_sitting_standing_1.csv,P017,8,Female,sitting_standing,100.54,101,yes,OK
+CLASS_P018_sitting_standing_1.csv,P018,8,Male,sitting_standing,142.6,101,yes,OK
+CLASS_P019_sitting_standing_1.csv,P019,19,Female,sitting_standing,137.44,101,yes,OK
+CLASS_P020_sitting_standing_1.csv,P020,50,Male,sitting_standing,67.64,101,yes,OK
+CLASS_P021_sitting_standing_1.csv,P021,21,Female,sitting_standing,7.14,100,yes,OK
+CLASS_P022_sitting_standing_1.csv,P022,23,Male,sitting_standing,257.7,100,yes,OK
+CLASS_P022_sitting_standing_2.csv,P022,23,Male,sitting_standing,200.94,99,yes,OK
+CLASS_P023_sitting_standing_1.csv,P023,13,Female,sitting_standing,30.54,50,no,includes gravity
+CLASS_P024_sitting_standing_1.csv,P024,22,Female,sitting_standing,33.2,50,no,includes gravity; placement: top of phone up
+CLASS_P025_sitting_standing_1.csv,P025,19,Female,sitting_standing,31.28,50,no,includes gravity; placement: top of phone up
+CLASS_P026_sitting_standing_1.csv,P026,15,Male,sitting_standing,33.86,50,no,includes gravity; placement: top of phone up
+CLASS_P027_sitting_standing_1.csv,P027,55,Male,sitting_standing,31.1,50,no,includes gravity; placement: top of phone up
+CLASS_P028_sitting_standing_1.csv,P028,52,Female,sitting_standing,31.14,50,no,includes gravity; placement: top of phone up
+CLASS_P029_sitting_standing_1.csv,P029,21,Female,sitting_standing,524.3,100,yes,OK
+CLASS_P002_walking_1.csv,P002,25,Male,walking,852.0,50,no,mean removed per 3 s window
+CLASS_P003_walking_1.csv,P003,29,Female,walking,357.0,50,no,mean removed per 3 s window
+CLASS_P001_walking_1.csv,P001,15,Male,walking,45.32,100,yes,OK
+CLASS_P001_walking_2.csv,P001,15,Male,walking,50.44,100,yes,OK
+CLASS_P007_walking_1.csv,P007,21,Female,walking,6.12,125,yes,OK
+CLASS_P007_walking_2.csv,P007,21,Female,walking,10.58,125,yes,OK
+CLASS_P007_walking_3.csv,P007,21,Female,walking,20.32,125,yes,OK
+CLASS_P007_walking_4.csv,P007,21,Female,walking,7.46,125,yes,gap: cut there
+CLASS_P007_walking_5.csv,P007,21,Female,walking,20.32,125,yes,gap: cut there
+CLASS_P007_walking_6.csv,P007,21,Female,walking,7.94,125,yes,gap: cut there
+CLASS_P007_walking_7.csv,P007,21,Female,walking,20.32,125,yes,gap: cut there
+CLASS_P007_walking_8.csv,P007,21,Female,walking,2.78,125,yes,gap: cut there
+CLASS_P007_walking_9.csv,P007,21,Female,walking,6.1,125,yes,gap: cut there
+CLASS_P007_walking_10.csv,P007,21,Female,walking,12.2,125,yes,OK
+CLASS_P007_walking_11.csv,P007,21,Female,walking,13.64,125,yes,gap: cut there
+CLASS_P007_walking_12.csv,P007,21,Female,walking,14.22,125,yes,gap: cut there
+CLASS_P007_walking_13.csv,P007,21,Female,walking,6.16,125,yes,OK
+CLASS_P007_walking_14.csv,P007,21,Female,walking,9.64,125,yes,OK
+CLASS_P007_walking_15.csv,P007,21,Female,walking,6.16,125,yes,OK
+CLASS_P007_walking_16.csv,P007,21,Female,walking,7.62,125,yes,gap: cut there
+CLASS_P007_walking_17.csv,P007,21,Female,walking,3.7,125,yes,gap: cut there
+CLASS_P007_walking_18.csv,P007,21,Female,walking,5.92,125,yes,gap: cut there
+CLASS_P007_walking_19.csv,P007,21,Female,walking,6.16,125,yes,gap: cut there
+CLASS_P007_walking_20.csv,P007,21,Female,walking,4.02,125,yes,gap: cut there
+CLASS_P007_walking_21.csv,P007,21,Female,walking,3.66,125,yes,gap: cut there
+CLASS_P007_walking_22.csv,P007,21,Female,walking,6.06,125,yes,OK
+CLASS_P007_walking_23.csv,P007,21,Female,walking,3.82,125,yes,OK
+CLASS_P007_walking_24.csv,P007,21,Female,walking,6.08,125,yes,OK
+CLASS_P007_walking_25.csv,P007,21,Female,walking,4.08,125,yes,gap: cut there
+CLASS_P007_walking_26.csv,P007,21,Female,walking,6.08,125,yes,gap: cut there
+CLASS_P007_walking_27.csv,P007,21,Female,walking,7.42,125,yes,gap: cut there
+CLASS_P007_walking_28.csv,P007,21,Female,walking,6.04,125,yes,gap: cut there
+CLASS_P007_walking_29.csv,P007,21,Female,walking,5.32,125,yes,gap: cut there
+CLASS_P007_walking_30.csv,P007,21,Female,walking,6.0,125,yes,gap: cut there
+CLASS_P007_walking_31.csv,P007,21,Female,walking,5.2,125,yes,gap: cut there
+CLASS_P007_walking_32.csv,P007,21,Female,walking,3.6,125,yes,gap: cut there
+CLASS_P007_walking_33.csv,P007,21,Female,walking,5.58,125,yes,gap: cut there
+CLASS_P007_walking_34.csv,P007,21,Female,walking,11.76,125,yes,gap: cut there
+CLASS_P007_walking_35.csv,P007,21,Female,walking,10.56,125,yes,gap: cut there
+CLASS_P007_walking_36.csv,P007,21,Female,walking,11.76,125,yes,gap: cut there
+CLASS_P007_walking_37.csv,P007,21,Female,walking,5.1,125,yes,gap: cut there
+CLASS_P007_walking_38.csv,P007,21,Female,walking,11.76,125,yes,gap: cut there
+CLASS_P007_walking_39.csv,P007,21,Female,walking,6.6,125,yes,gap: cut there
+CLASS_P007_walking_40.csv,P007,21,Female,walking,11.76,125,yes,gap: cut there
+CLASS_P007_walking_41.csv,P007,21,Female,walking,6.86,125,yes,gap: cut there
+CLASS_P007_walking_42.csv,P007,21,Female,walking,5.88,125,yes,gap: cut there
+CLASS_P007_walking_43.csv,P007,21,Female,walking,5.72,125,yes,OK
+CLASS_P007_walking_44.csv,P007,21,Female,walking,10.64,125,yes,OK
+CLASS_P007_walking_45.csv,P007,21,Female,walking,5.88,125,yes,OK
+CLASS_P007_walking_46.csv,P007,21,Female,walking,11.44,125,yes,OK
+CLASS_P007_walking_47.csv,P007,21,Female,walking,2.68,125,yes,gap: cut there
+CLASS_P007_walking_48.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_49.csv,P007,21,Female,walking,4.34,125,yes,gap: cut there
+CLASS_P007_walking_50.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_51.csv,P007,21,Female,walking,5.34,125,yes,gap: cut there
+CLASS_P007_walking_52.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_53.csv,P007,21,Female,walking,6.9,125,yes,gap: cut there
+CLASS_P007_walking_54.csv,P007,21,Female,walking,5.72,125,yes,gap: cut there
+CLASS_P007_walking_55.csv,P007,21,Female,walking,5.72,125,yes,sensor offset
+CLASS_P007_walking_56.csv,P007,21,Female,walking,17.14,125,yes,OK
+CLASS_P007_walking_57.csv,P007,21,Female,walking,3.96,125,yes,gap: cut there
+CLASS_P007_walking_58.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_59.csv,P007,21,Female,walking,5.16,125,yes,gap: cut there
+CLASS_P007_walking_60.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_61.csv,P007,21,Female,walking,2.68,125,yes,gap: cut there
+CLASS_P007_walking_62.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_63.csv,P007,21,Female,walking,4.1,125,yes,gap: cut there
+CLASS_P007_walking_64.csv,P007,21,Female,walking,4.56,125,yes,gap: cut there
+CLASS_P007_walking_65.csv,P007,21,Female,walking,8.12,125,yes,OK
+CLASS_P007_walking_66.csv,P007,21,Female,walking,4.68,125,yes,OK
+CLASS_P007_walking_67.csv,P007,21,Female,walking,4.68,125,yes,gap: cut there
+CLASS_P007_walking_68.csv,P007,21,Female,walking,13.48,125,yes,gap: cut there
+CLASS_P007_walking_69.csv,P007,21,Female,walking,4.8,125,yes,gap: cut there
+CLASS_P007_walking_70.csv,P007,21,Female,walking,13.44,125,yes,gap: cut there
+CLASS_P007_walking_71.csv,P007,21,Female,walking,13.44,125,yes,gap: cut there
+CLASS_P007_walking_72.csv,P007,21,Female,walking,4.94,125,yes,gap: cut there
+CLASS_P007_walking_73.csv,P007,21,Female,walking,2.7,125,yes,gap: cut there
+CLASS_P007_walking_74.csv,P007,21,Female,walking,9.42,125,yes,OK
+CLASS_P007_walking_75.csv,P007,21,Female,walking,5.94,125,yes,gap: cut there
+CLASS_P007_walking_76.csv,P007,21,Female,walking,6.72,125,yes,gap: cut there
+CLASS_P007_walking_77.csv,P007,21,Female,walking,5.72,125,yes,OK
+CLASS_P007_walking_78.csv,P007,21,Female,walking,5.22,125,yes,gap: cut there
+CLASS_P007_walking_79.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_80.csv,P007,21,Female,walking,5.06,125,yes,gap: cut there
+CLASS_P007_walking_81.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_82.csv,P007,21,Female,walking,3.54,125,yes,gap: cut there
+CLASS_P007_walking_83.csv,P007,21,Female,walking,11.44,125,yes,gap: cut there
+CLASS_P007_walking_84.csv,P007,21,Female,walking,4.8,125,yes,gap: cut there
+CLASS_P007_walking_85.csv,P007,21,Female,walking,11.42,125,yes,gap: cut there
+CLASS_P007_walking_86.csv,P007,21,Female,walking,7.06,125,yes,gap: cut there
+CLASS_P007_walking_87.csv,P007,21,Female,walking,4.54,125,yes,gap: cut there
+CLASS_P007_walking_88.csv,P007,21,Female,walking,3.76,125,yes,OK
+CLASS_P007_walking_89.csv,P007,21,Female,walking,7.44,125,yes,OK
+CLASS_P007_walking_90.csv,P007,21,Female,walking,3.0,125,yes,OK
+CLASS_P007_walking_91.csv,P007,21,Female,walking,5.56,125,yes,OK
+CLASS_P007_walking_92.csv,P007,21,Female,walking,5.52,125,yes,OK
+CLASS_P007_walking_93.csv,P007,21,Female,walking,5.12,125,yes,OK
+CLASS_P007_walking_94.csv,P007,21,Female,walking,7.3,125,yes,OK
+CLASS_P007_walking_95.csv,P007,21,Female,walking,5.32,125,yes,OK
+CLASS_P007_walking_96.csv,P007,21,Female,walking,6.44,125,yes,OK
+CLASS_P007_walking_97.csv,P007,21,Female,walking,14.16,125,yes,OK
+CLASS_P007_walking_98.csv,P007,21,Female,walking,8.8,125,yes,OK
+CLASS_P007_walking_99.csv,P007,21,Female,walking,4.2,125,yes,OK
+CLASS_P007_walking_100.csv,P007,21,Female,walking,4.62,125,yes,OK
+CLASS_P007_walking_101.csv,P007,21,Female,walking,3.12,125,yes,OK
+CLASS_P007_walking_102.csv,P007,21,Female,walking,3.12,125,yes,OK
+CLASS_P007_walking_103.csv,P007,21,Female,walking,3.86,125,yes,OK
+CLASS_P007_walking_104.csv,P007,21,Female,walking,3.78,125,yes,OK
+CLASS_P007_walking_105.csv,P007,21,Female,walking,4.46,125,yes,OK
+CLASS_P007_walking_106.csv,P007,21,Female,walking,6.1,125,yes,OK
+CLASS_P007_walking_107.csv,P007,21,Female,walking,8.32,125,yes,OK
+CLASS_P007_walking_108.csv,P007,21,Female,walking,3.12,125,yes,OK
+CLASS_P007_walking_109.csv,P007,21,Female,walking,4.1,125,yes,OK
+CLASS_P007_walking_110.csv,P007,21,Female,walking,2.88,125,yes,OK
+CLASS_P007_walking_111.csv,P007,21,Female,walking,7.96,125,yes,OK
+CLASS_P007_walking_112.csv,P007,21,Female,walking,3.96,125,yes,OK
+CLASS_P007_walking_113.csv,P007,21,Female,walking,6.84,125,yes,OK
+CLASS_P007_walking_114.csv,P007,21,Female,walking,5.02,125,yes,OK
+CLASS_P007_walking_115.csv,P007,21,Female,walking,5.66,125,yes,OK
+CLASS_P007_walking_116.csv,P007,21,Female,walking,6.12,125,yes,OK
+CLASS_P007_walking_117.csv,P007,21,Female,walking,7.04,125,yes,OK
+CLASS_P007_walking_118.csv,P007,21,Female,walking,5.44,125,yes,OK
+CLASS_P007_walking_119.csv,P007,21,Female,walking,8.36,125,yes,OK
+CLASS_P007_walking_120.csv,P007,21,Female,walking,6.08,125,yes,OK
+CLASS_P007_walking_121.csv,P007,21,Female,walking,5.24,125,yes,OK
+CLASS_P007_walking_122.csv,P007,21,Female,walking,6.68,125,yes,OK
+CLASS_P007_walking_123.csv,P007,21,Female,walking,6.32,125,yes,OK
+CLASS_P007_walking_124.csv,P007,21,Female,walking,7.42,125,yes,OK
+CLASS_P007_walking_125.csv,P007,21,Female,walking,7.66,125,yes,OK
+CLASS_P007_walking_126.csv,P007,21,Female,walking,6.52,125,yes,OK
+CLASS_P007_walking_127.csv,P007,21,Female,walking,9.28,125,yes,OK
+CLASS_P007_walking_128.csv,P007,21,Female,walking,10.0,125,yes,OK
+CLASS_P007_walking_129.csv,P007,21,Female,walking,4.64,125,yes,OK
+CLASS_P007_walking_130.csv,P007,21,Female,walking,5.42,125,yes,OK
+CLASS_P007_walking_131.csv,P007,21,Female,walking,7.44,125,yes,OK
+CLASS_P007_walking_132.csv,P007,21,Female,walking,3.72,125,yes,OK
+CLASS_P007_walking_133.csv,P007,21,Female,walking,3.26,125,yes,OK
+CLASS_P007_walking_134.csv,P007,21,Female,walking,8.14,125,yes,OK
+CLASS_P013_walking_1.csv,P013,10,Female,walking,53.0,101,yes,OK
+CLASS_P012_walking_1.csv,P012,44,Female,walking,50.94,101,yes,OK
+CLASS_P016_walking_1.csv,P016,74,Female,walking,48.94,101,yes,OK
+CLASS_P011_walking_1.csv,P011,14,Male,walking,51.06,101,yes,OK
+CLASS_P017_walking_1.csv,P017,8,Female,walking,46.96,101,yes,OK
+CLASS_P009_walking_1.csv,P009,17,Male,walking,66.7,101,yes,OK
+CLASS_P008_walking_1.csv,P008,48,Female,walking,44.96,101,yes,OK
+CLASS_P018_walking_1.csv,P018,8,Male,walking,48.58,101,yes,OK
+CLASS_P020_walking_1.csv,P020,50,Male,walking,45.28,101,yes,OK
+CLASS_P010_walking_1.csv,P010,11,Male,walking,32.86,101,yes,OK
+CLASS_P031_walking_1.csv,P031,41,Female,walking,61.02,101,yes,OK
+CLASS_P032_walking_1.csv,P032,11,Male,walking,52.08,101,yes,OK
+CLASS_P015_walking_1.csv,P015,15,Male,walking,71.96,101,yes,OK
+CLASS_P033_walking_1.csv,P033,22,Male,walking,167.68,122,yes,OK
+CLASS_P006_walking_1.csv,P006,24,Female,walking,217.98,123,yes,OK
+CLASS_P034_walking_1.csv,P034,18,Male,walking,86.36,123,yes,OK
+CLASS_P022_walking_1.csv,P022,23,Male,walking,461.6,99,yes,OK
+CLASS_P021_walking_1.csv,P021,21,Female,walking,6.5,100,yes,OK
+CLASS_P027_walking_1.csv,P027,55,Male,walking,33.96,50,no,frozen values; includes gravity; placement: top of phone up
+CLASS_P024_walking_1.csv,P024,22,Female,walking,31.08,50,no,includes gravity; placement: top of phone up
+CLASS_P028_walking_1.csv,P028,52,Female,walking,31.3,50,no,includes gravity; placement: top of phone up
+CLASS_P026_walking_1.csv,P026,15,Male,walking,32.28,50,no,includes gravity; placement: top of phone up
+CLASS_P023_walking_1.csv,P023,13,Female,walking,31.06,50,no,includes gravity; placement: top of phone up
+CLASS_P025_walking_1.csv,P025,19,Female,walking,32.08,50,no,includes gravity; placement: top of phone up
+CLASS_P029_walking_1.csv,P029,21,Female,walking,487.16,100,yes,OK
+CLASS_P005_walking_1.csv,P005,24,Male,walking,270.34,210,yes,OK
+CLASS_P005_walking_2.csv,P005,24,Male,walking,18.0,210,yes,OK
+CLASS_P005_walking_3.csv,P005,24,Male,walking,54.04,210,yes,OK
+CLASS_P005_walking_4.csv,P005,24,Male,walking,1295.94,210,yes,gap: cut there
+CLASS_P005_walking_5.csv,P005,24,Male,walking,90.04,210,yes,gap: cut there
+CLASS_P005_walking_6.csv,P005,24,Male,walking,18.0,210,yes,OK
+CLASS_P005_walking_7.csv,P005,24,Male,walking,7.46,210,yes,sensor offset
+CLASS_P005_walking_8.csv,P005,24,Male,walking,126.14,210,yes,OK
+CLASS_P005_walking_9.csv,P005,24,Male,walking,67.86,210,yes,OK
+CLASS_P005_walking_10.csv,P005,24,Male,walking,75.16,210,yes,OK
+CLASS_P005_walking_11.csv,P005,24,Male,walking,637.58,210,yes,OK
+CLASS_P005_walking_12.csv,P005,24,Male,walking,54.02,210,yes,OK
+CLASS_P002_upstairs_1.csv,P002,25,Male,upstairs,252.0,50,no,mean removed per 3 s window
+CLASS_P035_upstairs_1.csv,P035,63,Male,upstairs,300.0,50,no,mean removed per 3 s window
+CLASS_P036_upstairs_1.csv,P036,13,Male,upstairs,93.0,50,no,mean removed per 3 s window
+CLASS_P005_upstairs_1.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_2.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_3.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_4.csv,P005,24,Male,upstairs,19.36,210,yes,OK
+CLASS_P005_upstairs_5.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_6.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_7.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_8.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_9.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_10.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_11.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_12.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_13.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_14.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_15.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_16.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_17.csv,P005,24,Male,upstairs,19.8,210,yes,gap: cut there
+CLASS_P005_upstairs_18.csv,P005,24,Male,upstairs,19.92,210,yes,gap: cut there
+CLASS_P005_upstairs_19.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_20.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_21.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_22.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_23.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_24.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_25.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_26.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P005_upstairs_27.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_28.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_29.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_30.csv,P005,24,Male,upstairs,19.9,210,yes,OK
+CLASS_P005_upstairs_31.csv,P005,24,Male,upstairs,19.92,210,yes,OK
+CLASS_P022_upstairs_1.csv,P022,23,Male,upstairs,251.88,99,yes,OK
+CLASS_P030_upstairs_1.csv,P030,21,Male,upstairs,28.32,100,yes,OK
+CLASS_P034_upstairs_1.csv,P034,18,Male,upstairs,330.48,123,yes,OK
+CLASS_P033_upstairs_1.csv,P033,22,Male,upstairs,551.74,123,yes,OK
+CLASS_P025_upstairs_1.csv,P025,19,Female,upstairs,32.98,50,no,clock rebuilt; includes gravity; placement: top of phone up
+CLASS_P026_upstairs_1.csv,P026,15,Male,upstairs,30.84,50,no,includes gravity; placement: top of phone up
+CLASS_P024_upstairs_1.csv,P024,22,Female,upstairs,31.86,50,no,includes gravity; placement: top of phone up
+CLASS_P023_upstairs_1.csv,P023,13,Female,upstairs,32.82,50,no,includes gravity; placement: top of phone up
+CLASS_P028_upstairs_1.csv,P028,52,Female,upstairs,31.08,50,no,includes gravity; placement: top of phone up
+CLASS_P007_upstairs_1.csv,P007,21,Female,upstairs,20.94,125,yes,OK
+CLASS_P007_upstairs_2.csv,P007,21,Female,upstairs,20.74,125,yes,OK
+CLASS_P007_upstairs_3.csv,P007,21,Female,upstairs,24.46,125,yes,OK
+CLASS_P007_upstairs_4.csv,P007,21,Female,upstairs,5.08,125,yes,OK
+CLASS_P007_upstairs_5.csv,P007,21,Female,upstairs,20.82,125,yes,OK
+CLASS_P007_upstairs_6.csv,P007,21,Female,upstairs,15.7,125,yes,OK
+CLASS_P015_upstairs_1.csv,P015,15,Male,upstairs,22.24,101,yes,OK
+CLASS_P019_upstairs_1.csv,P019,19,Female,upstairs,33.32,101,yes,OK
+CLASS_P019_upstairs_2.csv,P019,19,Female,upstairs,29.6,101,yes,OK
+CLASS_P011_upstairs_1.csv,P011,14,Male,upstairs,20.4,101,yes,OK
+CLASS_P011_upstairs_2.csv,P011,14,Male,upstairs,22.78,101,yes,OK
+CLASS_P008_upstairs_1.csv,P008,48,Female,upstairs,27.98,101,yes,OK
+CLASS_P020_upstairs_1.csv,P020,50,Male,upstairs,24.72,101,yes,OK
+CLASS_P037_upstairs_1.csv,P037,18,Male,upstairs,23.64,101,yes,OK
+CLASS_P038_upstairs_1.csv,P038,49,Male,upstairs,23.24,101,yes,OK
+CLASS_P013_upstairs_1.csv,P013,10,Female,upstairs,25.88,101,yes,OK
+CLASS_P015_upstairs_2.csv,P015,15,Male,upstairs,23.8,101,yes,OK
+CLASS_P031_upstairs_1.csv,P031,41,Female,upstairs,22.34,101,yes,OK
+CLASS_P017_upstairs_1.csv,P017,8,Female,upstairs,27.76,101,yes,OK
+CLASS_P017_upstairs_2.csv,P017,8,Female,upstairs,25.62,101,yes,OK
+CLASS_P016_upstairs_1.csv,P016,74,Female,upstairs,41.22,101,yes,OK
+CLASS_P018_upstairs_1.csv,P018,8,Male,upstairs,57.98,101,yes,OK
+CLASS_P021_upstairs_1.csv,P021,21,Female,upstairs,12.28,100,yes,clock rebuilt
+CLASS_P029_upstairs_1.csv,P029,21,Female,upstairs,508.86,100,yes,OK
+CLASS_P005_downstairs_1.csv,P005,24,Male,downstairs,19.98,210,yes,OK
+CLASS_P005_downstairs_2.csv,P005,24,Male,downstairs,19.98,210,yes,OK
+CLASS_P005_downstairs_3.csv,P005,24,Male,downstairs,17.9,210,yes,OK
+CLASS_P005_downstairs_4.csv,P005,24,Male,downstairs,17.18,210,yes,OK
+CLASS_P005_downstairs_5.csv,P005,24,Male,downstairs,16.42,210,yes,gap: cut there
+CLASS_P005_downstairs_6.csv,P005,24,Male,downstairs,16.4,210,yes,gap: cut there
+CLASS_P005_downstairs_7.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_8.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_9.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_10.csv,P005,24,Male,downstairs,16.42,210,yes,OK
+CLASS_P005_downstairs_11.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_12.csv,P005,24,Male,downstairs,16.42,210,yes,OK
+CLASS_P005_downstairs_13.csv,P005,24,Male,downstairs,16.42,210,yes,OK
+CLASS_P005_downstairs_14.csv,P005,24,Male,downstairs,16.4,210,yes,gap: cut there
+CLASS_P005_downstairs_15.csv,P005,24,Male,downstairs,16.4,210,yes,gap: cut there
+CLASS_P005_downstairs_16.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_17.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_18.csv,P005,24,Male,downstairs,16.42,210,yes,OK
+CLASS_P005_downstairs_19.csv,P005,24,Male,downstairs,16.42,210,yes,gap: cut there
+CLASS_P005_downstairs_20.csv,P005,24,Male,downstairs,16.4,210,yes,gap: cut there
+CLASS_P005_downstairs_21.csv,P005,24,Male,downstairs,16.42,210,yes,OK
+CLASS_P005_downstairs_22.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_23.csv,P005,24,Male,downstairs,16.42,210,yes,gap: cut there
+CLASS_P005_downstairs_24.csv,P005,24,Male,downstairs,16.42,210,yes,gap: cut there
+CLASS_P005_downstairs_25.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_26.csv,P005,24,Male,downstairs,16.4,210,yes,gap: cut there
+CLASS_P005_downstairs_27.csv,P005,24,Male,downstairs,16.42,210,yes,gap: cut there
+CLASS_P005_downstairs_28.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P005_downstairs_29.csv,P005,24,Male,downstairs,16.42,210,yes,OK
+CLASS_P005_downstairs_30.csv,P005,24,Male,downstairs,16.4,210,yes,OK
+CLASS_P029_downstairs_1.csv,P029,21,Female,downstairs,497.92,100,yes,OK
+CLASS_P002_downstairs_1.csv,P002,25,Male,downstairs,105.0,50,no,mean removed per 3 s window
+CLASS_P004_downstairs_1.csv,P004,56,Female,downstairs,363.0,50,no,mean removed per 3 s window
+CLASS_P035_downstairs_1.csv,P035,63,Male,downstairs,294.0,50,no,mean removed per 3 s window
+CLASS_P036_downstairs_1.csv,P036,13,Male,downstairs,30.0,50,no,mean removed per 3 s window
+CLASS_P022_downstairs_1.csv,P022,23,Male,downstairs,476.62,99,yes,OK
+CLASS_P033_downstairs_1.csv,P033,22,Male,downstairs,413.98,123,yes,OK
+CLASS_P034_downstairs_1.csv,P034,18,Male,downstairs,293.74,123,yes,OK
+CLASS_P024_downstairs_1.csv,P024,22,Female,downstairs,29.84,50,no,includes gravity; placement: top of phone up
+CLASS_P023_downstairs_1.csv,P023,13,Female,downstairs,31.56,50,no,includes gravity; placement: top of phone up
+CLASS_P025_downstairs_1.csv,P025,19,Female,downstairs,32.48,50,no,includes gravity; placement: top of phone up
+CLASS_P026_downstairs_1.csv,P026,15,Male,downstairs,31.18,50,no,includes gravity; placement: top of phone up
+CLASS_P028_downstairs_1.csv,P028,52,Female,downstairs,30.98,50,no,includes gravity; placement: top of phone up
+CLASS_P027_downstairs_1.csv,P027,55,Male,downstairs,31.32,50,no,includes gravity; placement: top of phone up
+CLASS_P007_downstairs_1.csv,P007,21,Female,downstairs,18.14,125,yes,OK
+CLASS_P007_downstairs_2.csv,P007,21,Female,downstairs,17.86,125,yes,OK
+CLASS_P007_downstairs_3.csv,P007,21,Female,downstairs,16.46,125,yes,OK
+CLASS_P007_downstairs_4.csv,P007,21,Female,downstairs,18.04,125,yes,OK
+CLASS_P007_downstairs_5.csv,P007,21,Female,downstairs,17.3,125,yes,OK
+CLASS_P007_downstairs_6.csv,P007,21,Female,downstairs,18.38,125,yes,OK
+CLASS_P007_downstairs_7.csv,P007,21,Female,downstairs,17.3,125,yes,OK
+CLASS_P007_downstairs_8.csv,P007,21,Female,downstairs,20.42,125,yes,OK
+CLASS_P020_downstairs_1.csv,P020,50,Male,downstairs,22.66,101,yes,OK
+CLASS_P037_downstairs_1.csv,P037,18,Male,downstairs,26.22,101,yes,OK
+CLASS_P018_downstairs_1.csv,P018,8,Male,downstairs,62.32,101,yes,OK
+CLASS_P019_downstairs_1.csv,P019,19,Female,downstairs,30.28,101,yes,OK
+CLASS_P011_downstairs_1.csv,P011,14,Male,downstairs,19.0,101,yes,OK
+CLASS_P011_downstairs_2.csv,P011,14,Male,downstairs,19.66,101,yes,OK
+CLASS_P008_downstairs_1.csv,P008,48,Female,downstairs,19.54,101,yes,OK
+CLASS_P019_downstairs_2.csv,P019,19,Female,downstairs,35.06,101,yes,OK
+CLASS_P013_downstairs_1.csv,P013,10,Female,downstairs,25.18,101,yes,OK
+CLASS_P015_downstairs_1.csv,P015,15,Male,downstairs,23.42,101,yes,OK
+CLASS_P015_downstairs_2.csv,P015,15,Male,downstairs,21.2,101,yes,OK
+CLASS_P031_downstairs_1.csv,P031,41,Female,downstairs,23.92,101,yes,OK
+CLASS_P017_downstairs_1.csv,P017,8,Female,downstairs,22.4,101,yes,OK
+CLASS_P017_downstairs_2.csv,P017,8,Female,downstairs,25.04,101,yes,OK
+CLASS_P016_downstairs_1.csv,P016,74,Female,downstairs,38.0,101,yes,OK
+CLASS_P021_downstairs_1.csv,P021,21,Female,downstairs,10.62,99,yes,clock rebuilt
+CLASS_P005_running_1.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_2.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_3.csv,P005,24,Male,running,30.0,210,yes,OK
+CLASS_P005_running_4.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_5.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_6.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_7.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_8.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_9.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_10.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_11.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_12.csv,P005,24,Male,running,30.0,210,yes,sensor offset
+CLASS_P005_running_13.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_14.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_15.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_16.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_17.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P005_running_18.csv,P005,24,Male,running,30.0,210,yes,OK
+CLASS_P005_running_19.csv,P005,24,Male,running,29.98,210,yes,OK
+CLASS_P005_running_20.csv,P005,24,Male,running,29.98,210,yes,sensor offset
+CLASS_P024_running_1.csv,P024,22,Female,running,31.18,50,no,includes gravity; placement: top of phone up
+CLASS_P023_running_1.csv,P023,13,Female,running,31.66,50,no,includes gravity; placement: top of phone up
+CLASS_P025_running_1.csv,P025,19,Female,running,31.08,50,no,includes gravity; placement: top of phone up
+CLASS_P026_running_1.csv,P026,15,Male,running,32.26,50,no,includes gravity; placement: top of phone up
+CLASS_P028_running_1.csv,P028,52,Female,running,31.2,50,no,includes gravity; placement: top of phone up
+CLASS_P017_running_1.csv,P017,8,Female,running,37.42,101,yes,OK
+CLASS_P020_running_1.csv,P020,50,Male,running,53.88,101,yes,OK
+CLASS_P010_running_1.csv,P010,11,Male,running,45.9,101,yes,OK
+CLASS_P015_running_1.csv,P015,15,Male,running,75.14,101,yes,sensor offset
+CLASS_P039_running_1.csv,P039,18,Female,running,72.24,101,yes,OK
+CLASS_P011_running_1.csv,P011,14,Male,running,51.76,101,yes,OK
+CLASS_P018_running_1.csv,P018,8,Male,running,51.78,101,yes,OK
+CLASS_P013_running_1.csv,P013,10,Female,running,52.26,101,yes,OK
+CLASS_P031_running_1.csv,P031,41,Female,running,56.56,101,yes,OK
+CLASS_P021_running_1.csv,P021,21,Female,running,3.64,100,yes,OK
+CLASS_P033_running_1.csv,P033,22,Male,running,297.68,122,yes,OK
+CLASS_P022_running_1.csv,P022,23,Male,running,483.42,99,yes,OK
+CLASS_P029_running_1.csv,P029,21,Female,running,517.42,100,yes,OK

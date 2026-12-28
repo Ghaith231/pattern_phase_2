@@ -1,0 +1,796 @@
+Person_ID,Activity,Reason,Same_signal_group,Seconds
+P040,Sitting_Standing,removed: repeated signal,1,56.0
+P041,Sitting_Standing,removed: repeated signal,2,28.9
+P042,Sitting_Standing,removed: repeated signal,3,29.7
+P043,Sitting_Standing,removed: repeated signal,4,18.3
+P044,Sitting_Standing,removed: repeated signal,5,16.9
+P045,Sitting_Standing,removed: repeated signal,6,28.0
+P045,Sitting_Standing,removed: repeated signal,7,27.2
+P046,Sitting_Standing,removed: repeated signal,8,29.4
+P047,Sitting_Standing,removed: repeated signal,9,28.1
+P048,Sitting_Standing,removed: repeated signal,10,20.8
+P049,Sitting_Standing,removed: repeated signal,11,20.5
+P050,Sitting_Standing,removed: repeated signal,11,19.2
+P041,Sitting_Standing,removed: repeated signal,3,29.4
+P051,Sitting_Standing,removed: repeated signal,12,26.1
+P052,Sitting_Standing,removed: repeated signal,13,15.6
+P053,Sitting_Standing,removed: repeated signal,14,23.2
+P054,Sitting_Standing,removed: repeated signal,15,24.1
+P055,Sitting_Standing,removed: repeated signal,16,27.6
+P056,Sitting_Standing,removed: repeated signal,17,19.8
+P057,Sitting_Standing,removed: repeated signal,18,21.4
+P058,Sitting_Standing,removed: repeated signal,19,25.6
+P041,Sitting_Standing,removed: repeated signal,4,20.0
+P059,Sitting_Standing,removed: repeated signal,13,15.5
+P060,Sitting_Standing,removed: repeated signal,5,18.3
+P001,Sitting_Standing,removed: repeated signal,6,27.6
+P001,Sitting_Standing,removed: repeated signal,7,29.3
+P061,Sitting_Standing,removed: repeated signal,8,32.6
+P001,Sitting_Standing,removed: repeated signal,9,29.9
+P062,Sitting_Standing,removed: repeated signal,10,21.4
+P040,Sitting_Standing,removed: repeated signal,20,31.6
+P062,Sitting_Standing,removed: repeated signal,11,22.1
+P063,Sitting_Standing,removed: repeated signal,11,22.1
+P062,Sitting_Standing,removed: repeated signal,12,31.2
+P059,Sitting_Standing,removed: repeated signal,13,15.6
+P059,Sitting_Standing,removed: repeated signal,13,15.9
+P064,Sitting_Standing,removed: repeated signal,14,25.0
+P065,Sitting_Standing,removed: repeated signal,15,28.1
+P065,Sitting_Standing,removed: repeated signal,16,27.3
+P065,Sitting_Standing,removed: repeated signal,17,24.4
+P064,Sitting_Standing,removed: repeated signal,18,21.6
+P040,Sitting_Standing,removed: repeated signal,21,31.2
+P064,Sitting_Standing,removed: repeated signal,19,25.0
+P066,Sitting_Standing,removed: repeated signal,1,54.0
+P067,Sitting_Standing,removed: repeated signal,20,27.7
+P068,Sitting_Standing,removed: repeated signal,21,26.4
+P069,Sitting_Standing,removed: repeated signal,22,28.7
+P070,Sitting_Standing,removed: repeated signal,23,34.9
+P071,Sitting_Standing,removed: repeated signal,24,35.8
+P072,Sitting_Standing,removed: repeated signal,25,28.3
+P073,Sitting_Standing,removed: repeated signal,26,29.9
+P074,Sitting_Standing,removed: repeated signal,27,27.8
+P075,Sitting_Standing,removed: repeated signal,22,30.6
+P076,Sitting_Standing,removed: repeated signal,2,25.1
+P077,Sitting_Standing,removed: repeated signal,3,27.8
+P078,Sitting_Standing,removed: repeated signal,4,20.2
+P079,Sitting_Standing,removed: repeated signal,13,14.1
+P080,Sitting_Standing,removed: repeated signal,5,15.9
+P081,Sitting_Standing,removed: repeated signal,6,23.5
+P082,Sitting_Standing,removed: repeated signal,7,27.6
+P083,Sitting_Standing,removed: repeated signal,8,32.6
+P084,Sitting_Standing,removed: repeated signal,9,26.8
+P085,Sitting_Standing,removed: repeated signal,10,22.1
+P075,Sitting_Standing,removed: repeated signal,23,35.5
+P086,Sitting_Standing,removed: repeated signal,11,22.7
+P087,Sitting_Standing,removed: repeated signal,11,22.4
+P088,Sitting_Standing,removed: repeated signal,12,29.6
+P089,Sitting_Standing,removed: repeated signal,13,14.8
+P090,Sitting_Standing,removed: repeated signal,13,14.3
+P091,Sitting_Standing,removed: repeated signal,14,21.5
+P092,Sitting_Standing,removed: repeated signal,15,27.0
+P093,Sitting_Standing,removed: repeated signal,16,27.6
+P094,Sitting_Standing,removed: repeated signal,17,23.8
+P095,Sitting_Standing,removed: repeated signal,18,19.1
+P075,Sitting_Standing,removed: repeated signal,24,37.2
+P096,Sitting_Standing,removed: repeated signal,19,23.0
+P097,Sitting_Standing,removed: repeated signal,1,48.2
+P098,Sitting_Standing,removed: repeated signal,20,29.8
+P099,Sitting_Standing,removed: repeated signal,21,26.3
+P100,Sitting_Standing,removed: repeated signal,22,29.1
+P082,Sitting_Standing,removed: repeated signal,23,32.8
+P092,Sitting_Standing,removed: repeated signal,24,33.6
+P101,Sitting_Standing,removed: repeated signal,25,25.5
+P102,Sitting_Standing,removed: repeated signal,26,28.2
+P103,Sitting_Standing,removed: repeated signal,27,26.8
+P104,Sitting_Standing,removed: repeated signal,25,30.6
+P105,Sitting_Standing,removed: repeated signal,2,28.4
+P106,Sitting_Standing,removed: repeated signal,3,25.5
+P107,Sitting_Standing,removed: repeated signal,4,19.3
+P108,Sitting_Standing,removed: repeated signal,5,16.6
+P109,Sitting_Standing,removed: repeated signal,6,26.7
+P110,Sitting_Standing,removed: repeated signal,7,29.0
+P111,Sitting_Standing,removed: repeated signal,8,28.5
+P112,Sitting_Standing,removed: repeated signal,9,30.1
+P113,Sitting_Standing,removed: repeated signal,10,20.1
+P114,Sitting_Standing,removed: repeated signal,11,19.3
+P104,Sitting_Standing,removed: repeated signal,26,32.2
+P115,Sitting_Standing,removed: repeated signal,11,20.6
+P116,Sitting_Standing,removed: repeated signal,12,29.0
+P117,Sitting_Standing,removed: repeated signal,13,13.9
+P118,Sitting_Standing,removed: repeated signal,13,15.2
+P119,Sitting_Standing,removed: repeated signal,14,21.9
+P120,Sitting_Standing,removed: repeated signal,15,27.1
+P121,Sitting_Standing,removed: repeated signal,16,24.4
+P122,Sitting_Standing,removed: repeated signal,17,24.3
+P123,Sitting_Standing,removed: repeated signal,18,21.1
+P124,Sitting_Standing,removed: repeated signal,19,24.7
+P125,Sitting_Standing,removed: repeated signal,27,29.1
+P126,Sitting_Standing,removed: repeated signal,1,52.5
+P127,Sitting_Standing,removed: repeated signal,20,29.3
+P128,Sitting_Standing,removed: repeated signal,21,29.4
+P129,Sitting_Standing,removed: repeated signal,22,26.6
+P130,Sitting_Standing,removed: repeated signal,23,30.7
+P131,Sitting_Standing,removed: repeated signal,24,33.8
+P132,Sitting_Standing,removed: repeated signal,25,26.7
+P133,Sitting_Standing,removed: repeated signal,26,27.6
+P134,Sitting_Standing,removed: repeated signal,27,26.6
+P135,Sitting_Standing,removed: repeated signal,2,27.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.3
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.3
+P007,Sitting_Standing,removed: too short or repeated rows,,1.3
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.3
+P007,Sitting_Standing,removed: too short or repeated rows,,2.7
+P007,Sitting_Standing,removed: too short or repeated rows,,2.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.4
+P007,Sitting_Standing,removed: too short or repeated rows,,1.3
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,2.4
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,3.6
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,0.9
+P007,Sitting_Standing,removed: too short or repeated rows,,1.8
+P007,Sitting_Standing,removed: too short or repeated rows,,2.2
+P007,Sitting_Standing,removed: too short or repeated rows,,2.6
+P007,Sitting_Standing,removed: too short or repeated rows,,1.8
+P007,Sitting_Standing,removed: too short or repeated rows,,1.9
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,3.3
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,0.9
+P007,Sitting_Standing,removed: too short or repeated rows,,2.2
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,2.2
+P007,Sitting_Standing,removed: too short or repeated rows,,2.2
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,0.9
+P007,Sitting_Standing,removed: too short or repeated rows,,1.2
+P007,Sitting_Standing,removed: too short or repeated rows,,0.8
+P007,Sitting_Standing,removed: too short or repeated rows,,0.7
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,2.2
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,0.8
+P007,Sitting_Standing,removed: too short or repeated rows,,1.8
+P007,Sitting_Standing,removed: too short or repeated rows,,1.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.8
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.4
+P007,Sitting_Standing,removed: too short or repeated rows,,1.3
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.2
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.3
+P007,Sitting_Standing,removed: too short or repeated rows,,1.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.4
+P007,Sitting_Standing,removed: too short or repeated rows,,1.4
+P007,Sitting_Standing,removed: too short or repeated rows,,1.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,0.7
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,1.7
+P007,Sitting_Standing,removed: too short or repeated rows,,1.8
+P007,Sitting_Standing,removed: too short or repeated rows,,1.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.1
+P007,Sitting_Standing,removed: too short or repeated rows,,0.9
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,10.0
+P007,Sitting_Standing,removed: too short or repeated rows,,18.2
+P007,Sitting_Standing,removed: too short or repeated rows,,4.4
+P007,Sitting_Standing,removed: too short or repeated rows,,27.5
+P007,Sitting_Standing,removed: too short or repeated rows,,38.5
+P007,Sitting_Standing,removed: too short or repeated rows,,49.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,54.9
+P007,Sitting_Standing,removed: too short or repeated rows,,3.2
+P007,Sitting_Standing,removed: too short or repeated rows,,9.7
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.6
+P007,Sitting_Standing,removed: too short or repeated rows,,1.4
+P007,Sitting_Standing,removed: too short or repeated rows,,25.5
+P007,Sitting_Standing,removed: too short or repeated rows,,29.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.3
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.9
+P007,Sitting_Standing,removed: too short or repeated rows,,2.4
+P007,Sitting_Standing,removed: too short or repeated rows,,1.9
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.9
+P007,Sitting_Standing,removed: too short or repeated rows,,2.2
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.5
+P007,Sitting_Standing,removed: too short or repeated rows,,2.1
+P007,Sitting_Standing,removed: too short or repeated rows,,1.9
+P007,Sitting_Standing,removed: too short or repeated rows,,1.8
+P007,Sitting_Standing,removed: too short or repeated rows,,2.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.4
+P007,Sitting_Standing,removed: too short or repeated rows,,2.0
+P007,Sitting_Standing,removed: too short or repeated rows,,1.6
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.5
+P007,Sitting_Standing,removed: too short or repeated rows,,1.0
+P136,Sitting_Standing,removed: repeated signal,134,2.5
+P136,Sitting_Standing,removed: repeated signal,135,2.5
+P137,Sitting_Standing,removed: repeated signal,134,2.5
+P138,Sitting_Standing,removed: repeated signal,135,2.5
+P139,Walking,removed: repeated signal,28,32.2
+P140,Walking,removed: repeated signal,29,42.1
+P141,Walking,removed: repeated signal,30,55.1
+P139,Walking,removed: repeated signal,28,31.2
+P127,Walking,removed: repeated signal,31,42.0
+P142,Walking,removed: repeated signal,32,60.1
+P143,Walking,removed: repeated signal,33,41.2
+P144,Walking,removed: repeated signal,34,40.4
+P145,Walking,removed: repeated signal,35,46.5
+P146,Walking,removed: repeated signal,36,35.1
+P147,Walking,removed: repeated signal,37,35.8
+P148,Walking,removed: repeated signal,38,35.3
+P149,Walking,removed: repeated signal,39,29.7
+P150,Walking,removed: repeated signal,29,39.8
+P151,Walking,removed: repeated signal,39,35.3
+P152,Walking,removed: repeated signal,40,50.9
+P153,Walking,removed: repeated signal,41,38.8
+P154,Walking,removed: repeated signal,42,46.1
+P155,Walking,removed: repeated signal,43,32.5
+P156,Walking,removed: repeated signal,44,54.5
+P157,Walking,removed: repeated signal,45,34.6
+P158,Walking,removed: repeated signal,46,36.1
+P159,Walking,removed: repeated signal,47,22.9
+P160,Walking,removed: repeated signal,40,64.4
+P161,Walking,removed: repeated signal,48,37.3
+P162,Walking,removed: repeated signal,49,51.9
+P163,Walking,removed: repeated signal,50,33.1
+P164,Walking,removed: repeated signal,51,30.6
+P165,Walking,removed: repeated signal,51,25.1
+P166,Walking,removed: repeated signal,52,32.5
+P167,Walking,removed: repeated signal,53,26.6
+P168,Walking,removed: repeated signal,54,29.8
+P169,Walking,removed: repeated signal,55,56.6
+P170,Walking,removed: repeated signal,56,33.5
+P171,Walking,removed: repeated signal,41,35.5
+P172,Walking,removed: repeated signal,57,21.9
+P173,Walking,removed: repeated signal,58,12.8
+P174,Walking,removed: repeated signal,59,49.4
+P175,Walking,removed: repeated signal,60,51.5
+P113,Walking,removed: repeated signal,58,13.5
+P176,Walking,removed: repeated signal,60,48.8
+P177,Walking,removed: repeated signal,61,21.2
+P178,Walking,removed: repeated signal,62,18.7
+P179,Walking,removed: repeated signal,38,28.3
+P180,Walking,removed: repeated signal,31,44.5
+P181,Walking,removed: repeated signal,42,42.7
+P182,Walking,removed: repeated signal,39,32.8
+P183,Walking,removed: repeated signal,63,19.4
+P184,Walking,removed: repeated signal,33,42.9
+P185,Walking,removed: repeated signal,64,24.1
+P186,Walking,removed: repeated signal,65,25.5
+P045,Walking,removed: repeated signal,66,18.8
+P187,Walking,removed: repeated signal,63,18.6
+P188,Walking,removed: repeated signal,67,33.9
+P189,Walking,removed: repeated signal,68,16.2
+P190,Walking,removed: repeated signal,69,17.6
+P191,Walking,removed: repeated signal,43,34.6
+P192,Walking,removed: repeated signal,30,60.2
+P040,Walking,removed: repeated signal,28,34.2
+P040,Walking,removed: repeated signal,31,46.8
+P040,Walking,removed: repeated signal,32,58.4
+P040,Walking,removed: repeated signal,33,47.4
+P193,Walking,removed: repeated signal,34,38.7
+P193,Walking,removed: repeated signal,35,46.5
+P193,Walking,removed: repeated signal,36,39.2
+P194,Walking,removed: repeated signal,37,38.7
+P194,Walking,removed: repeated signal,38,33.7
+P195,Walking,removed: repeated signal,44,44.2
+P194,Walking,removed: repeated signal,29,40.7
+P030,Walking,removed: repeated signal,39,36.7
+P030,Walking,removed: repeated signal,40,59.3
+P029,Walking,removed: repeated signal,41,37.2
+P029,Walking,removed: repeated signal,42,47.0
+P196,Walking,removed: repeated signal,43,40.0
+P196,Walking,removed: repeated signal,44,55.8
+P196,Walking,removed: repeated signal,45,43.2
+P197,Walking,removed: repeated signal,46,34.3
+P197,Walking,removed: repeated signal,47,22.0
+P198,Walking,removed: repeated signal,45,36.6
+P197,Walking,removed: repeated signal,48,37.1
+P125,Walking,removed: repeated signal,49,53.8
+P104,Walking,removed: repeated signal,50,34.7
+P060,Walking,removed: repeated signal,51,31.5
+P060,Walking,removed: repeated signal,51,31.5
+P059,Walking,removed: repeated signal,63,23.1
+P001,Walking,removed: repeated signal,52,39.3
+P061,Walking,removed: repeated signal,53,27.0
+P199,Walking,removed: repeated signal,46,34.1
+P001,Walking,removed: repeated signal,54,32.8
+P041,Walking,removed: repeated signal,55,54.3
+P041,Walking,removed: repeated signal,56,36.3
+P041,Walking,removed: repeated signal,57,25.5
+P062,Walking,removed: repeated signal,58,14.5
+P062,Walking,removed: repeated signal,59,51.9
+P062,Walking,removed: repeated signal,60,52.5
+P062,Walking,removed: repeated signal,58,14.5
+P063,Walking,removed: repeated signal,60,53.2
+P064,Walking,removed: repeated signal,61,26.4
+P200,Walking,removed: repeated signal,47,23.7
+P064,Walking,removed: repeated signal,62,22.6
+P064,Walking,removed: repeated signal,70,28.9
+P201,Walking,removed: repeated signal,38,33.8
+P201,Walking,removed: repeated signal,31,46.8
+P201,Walking,removed: repeated signal,39,36.7
+P059,Walking,removed: repeated signal,63,23.1
+P040,Walking,removed: repeated signal,33,47.4
+P065,Walking,removed: repeated signal,64,25.7
+P065,Walking,removed: repeated signal,65,29.0
+P065,Walking,removed: repeated signal,66,20.9
+P202,Walking,removed: repeated signal,31,47.4
+P203,Walking,removed: repeated signal,48,34.5
+P059,Walking,removed: repeated signal,63,23.1
+P061,Walking,removed: repeated signal,67,39.0
+P204,Walking,removed: repeated signal,68,17.8
+P204,Walking,removed: repeated signal,69,21.9
+P041,Walking,removed: repeated signal,30,59.7
+P205,Walking,removed: repeated signal,49,50.6
+P206,Walking,removed: repeated signal,50,33.4
+P207,Walking,removed: repeated signal,51,27.8
+P208,Walking,removed: repeated signal,51,24.5
+P209,Walking,removed: repeated signal,52,35.7
+P210,Walking,removed: repeated signal,53,27.9
+P211,Walking,removed: repeated signal,54,28.2
+P212,Walking,removed: repeated signal,55,53.7
+P213,Walking,removed: repeated signal,56,34.8
+P214,Walking,removed: repeated signal,32,55.5
+P215,Walking,removed: repeated signal,57,22.5
+P114,Walking,removed: repeated signal,58,12.2
+P216,Walking,removed: repeated signal,59,55.6
+P217,Walking,removed: repeated signal,60,43.5
+P218,Walking,removed: repeated signal,58,12.0
+P219,Walking,removed: repeated signal,60,49.3
+P220,Walking,removed: repeated signal,62,18.9
+P221,Walking,removed: repeated signal,70,24.8
+P222,Walking,removed: repeated signal,38,28.8
+P223,Walking,removed: repeated signal,31,46.9
+P224,Walking,removed: repeated signal,33,39.7
+P225,Walking,removed: repeated signal,39,34.2
+P226,Walking,removed: repeated signal,33,40.6
+P227,Walking,removed: repeated signal,64,26.8
+P228,Walking,removed: repeated signal,65,26.0
+P229,Walking,removed: repeated signal,66,20.2
+P230,Walking,removed: repeated signal,63,23.4
+P231,Walking,removed: repeated signal,67,35.1
+P189,Walking,removed: repeated signal,68,14.9
+P183,Walking,removed: repeated signal,69,17.1
+P232,Walking,removed: repeated signal,30,57.8
+P233,Walking,removed: repeated signal,34,34.7
+P066,Walking,removed: repeated signal,28,35.1
+P234,Walking,removed: repeated signal,31,43.8
+P235,Walking,removed: repeated signal,32,52.0
+P083,Walking,removed: repeated signal,33,41.4
+P236,Walking,removed: repeated signal,34,35.6
+P237,Walking,removed: repeated signal,35,48.4
+P238,Walking,removed: repeated signal,36,35.3
+P239,Walking,removed: repeated signal,37,34.2
+P240,Walking,removed: repeated signal,38,33.2
+P241,Walking,removed: repeated signal,29,38.1
+P242,Walking,removed: repeated signal,35,41.5
+P243,Walking,removed: repeated signal,39,31.0
+P244,Walking,removed: repeated signal,40,55.6
+P245,Walking,removed: repeated signal,41,35.0
+P246,Walking,removed: repeated signal,42,38.9
+P247,Walking,removed: repeated signal,43,37.2
+P248,Walking,removed: repeated signal,44,53.6
+P249,Walking,removed: repeated signal,45,39.9
+P001,Walking,removed: repeated signal,46,29.3
+P250,Walking,removed: repeated signal,47,20.4
+P251,Walking,removed: repeated signal,48,32.6
+P252,Walking,removed: repeated signal,36,40.7
+P253,Walking,removed: repeated signal,49,48.2
+P254,Walking,removed: repeated signal,50,28.3
+P255,Walking,removed: repeated signal,51,29.3
+P256,Walking,removed: repeated signal,51,28.2
+P257,Walking,removed: repeated signal,63,20.6
+P228,Walking,removed: repeated signal,52,33.0
+P128,Walking,removed: repeated signal,53,24.9
+P070,Walking,removed: repeated signal,54,32.4
+P107,Walking,removed: repeated signal,55,46.4
+P258,Walking,removed: repeated signal,56,32.8
+P259,Walking,removed: repeated signal,37,34.5
+P260,Walking,removed: repeated signal,57,22.3
+P261,Walking,removed: repeated signal,58,13.6
+P088,Walking,removed: repeated signal,59,52.1
+P262,Walking,removed: repeated signal,60,45.3
+P263,Walking,removed: repeated signal,58,11.9
+P264,Walking,removed: repeated signal,60,49.1
+P265,Walking,removed: repeated signal,61,24.2
+P266,Walking,removed: repeated signal,62,23.7
+P267,Walking,removed: repeated signal,70,29.3
+P268,Walking,removed: repeated signal,38,31.1
+P269,Walking,removed: repeated signal,38,28.2
+P270,Walking,removed: repeated signal,31,43.9
+P271,Walking,removed: repeated signal,39,35.7
+P272,Walking,removed: repeated signal,63,23.4
+P151,Walking,removed: repeated signal,33,44.1
+P273,Walking,removed: repeated signal,64,24.6
+P274,Walking,removed: repeated signal,65,29.9
+P275,Walking,removed: repeated signal,66,17.5
+P276,Walking,removed: repeated signal,67,36.7
+P277,Walking,removed: repeated signal,68,18.0
+P278,Walking,removed: repeated signal,69,21.6
+P007,Walking,removed: too short or repeated rows,,1.8
+P007,Walking,removed: too short or repeated rows,,2.0
+P007,Walking,removed: too short or repeated rows,,2.4
+P007,Walking,removed: too short or repeated rows,,5.9
+P007,Walking,removed: too short or repeated rows,,2.5
+P007,Walking,removed: too short or repeated rows,,1.5
+P007,Walking,removed: too short or repeated rows,,1.9
+P007,Walking,removed: too short or repeated rows,,1.8
+P007,Walking,removed: too short or repeated rows,,2.5
+P136,Walking,removed: repeated signal,136,2.5
+P136,Walking,removed: repeated signal,137,2.5
+P137,Walking,removed: repeated signal,136,2.5
+P138,Walking,removed: repeated signal,137,2.5
+P279,Upstairs,removed: repeated signal,71,57.4
+P280,Upstairs,removed: repeated signal,72,23.6
+P281,Upstairs,removed: repeated signal,73,13.0
+P282,Upstairs,removed: repeated signal,74,21.6
+P283,Upstairs,removed: repeated signal,75,20.2
+P284,Upstairs,removed: repeated signal,76,23.4
+P285,Upstairs,removed: repeated signal,77,19.3
+P286,Upstairs,removed: repeated signal,75,18.3
+P287,Upstairs,removed: repeated signal,76,25.8
+P077,Upstairs,removed: repeated signal,75,14.9
+P288,Upstairs,removed: repeated signal,78,19.3
+P289,Upstairs,removed: repeated signal,79,15.8
+P290,Upstairs,removed: repeated signal,80,12.9
+P216,Upstairs,removed: repeated signal,81,14.3
+P040,Upstairs,removed: repeated signal,71,62.5
+P040,Upstairs,removed: repeated signal,82,22.3
+P125,Upstairs,removed: repeated signal,83,25.2
+P196,Upstairs,removed: repeated signal,84,16.8
+P030,Upstairs,removed: repeated signal,85,15.0
+P030,Upstairs,removed: repeated signal,86,22.6
+P196,Upstairs,removed: repeated signal,87,18.4
+P197,Upstairs,removed: repeated signal,88,29.3
+P291,Upstairs,removed: repeated signal,89,16.3
+P197,Upstairs,removed: repeated signal,90,22.9
+P104,Upstairs,removed: repeated signal,72,23.7
+P059,Upstairs,removed: repeated signal,80,14.3
+P001,Upstairs,removed: repeated signal,89,17.1
+P001,Upstairs,removed: repeated signal,91,18.8
+P001,Upstairs,removed: repeated signal,92,17.6
+P061,Upstairs,removed: repeated signal,93,11.2
+P040,Upstairs,removed: repeated signal,94,65.4
+P060,Upstairs,removed: repeated signal,95,17.3
+P292,Upstairs,removed: repeated signal,96,52.7
+P293,Upstairs,removed: repeated signal,91,19.3
+P062,Upstairs,removed: repeated signal,97,27.3
+P062,Upstairs,removed: repeated signal,98,18.1
+P201,Upstairs,removed: repeated signal,85,15.1
+P201,Upstairs,removed: repeated signal,82,22.6
+P040,Upstairs,removed: repeated signal,82,22.6
+P201,Upstairs,removed: repeated signal,82,22.7
+P201,Upstairs,removed: repeated signal,87,18.4
+P064,Upstairs,removed: repeated signal,99,16.9
+P064,Upstairs,removed: repeated signal,73,15.7
+P064,Upstairs,removed: repeated signal,74,24.5
+P294,Upstairs,removed: repeated signal,92,16.1
+P061,Upstairs,removed: repeated signal,75,19.2
+P295,Upstairs,removed: repeated signal,76,26.8
+P065,Upstairs,removed: repeated signal,77,22.7
+P296,Upstairs,removed: repeated signal,75,18.9
+P295,Upstairs,removed: repeated signal,76,26.5
+P296,Upstairs,removed: repeated signal,75,18.7
+P065,Upstairs,removed: repeated signal,78,21.2
+P065,Upstairs,removed: repeated signal,79,17.4
+P062,Upstairs,removed: repeated signal,81,17.1
+P297,Upstairs,removed: repeated signal,93,9.9
+P298,Upstairs,removed: repeated signal,94,68.8
+P299,Upstairs,removed: repeated signal,95,15.7
+P300,Upstairs,removed: repeated signal,96,43.9
+P173,Upstairs,removed: repeated signal,97,28.4
+P224,Upstairs,removed: repeated signal,82,19.3
+P301,Upstairs,removed: repeated signal,98,15.4
+P302,Upstairs,removed: repeated signal,85,13.9
+P303,Upstairs,removed: repeated signal,82,20.3
+P304,Upstairs,removed: repeated signal,82,19.2
+P305,Upstairs,removed: repeated signal,82,20.3
+P050,Upstairs,removed: repeated signal,87,17.0
+P178,Upstairs,removed: repeated signal,99,16.3
+P306,Upstairs,removed: repeated signal,73,16.5
+P307,Upstairs,removed: repeated signal,74,21.6
+P308,Upstairs,removed: repeated signal,75,16.4
+P309,Upstairs,removed: repeated signal,83,22.8
+P310,Upstairs,removed: repeated signal,76,24.5
+P311,Upstairs,removed: repeated signal,77,21.9
+P260,Upstairs,removed: repeated signal,75,18.0
+P312,Upstairs,removed: repeated signal,76,26.9
+P043,Upstairs,removed: repeated signal,75,17.3
+P313,Upstairs,removed: repeated signal,78,17.0
+P314,Upstairs,removed: repeated signal,79,14.6
+P315,Upstairs,removed: repeated signal,81,16.2
+P316,Upstairs,removed: repeated signal,71,57.0
+P317,Upstairs,removed: repeated signal,82,22.8
+P318,Upstairs,removed: repeated signal,84,14.1
+P319,Upstairs,removed: repeated signal,83,22.4
+P320,Upstairs,removed: repeated signal,84,16.3
+P321,Upstairs,removed: repeated signal,85,14.3
+P322,Upstairs,removed: repeated signal,86,22.9
+P323,Upstairs,removed: repeated signal,87,18.6
+P324,Upstairs,removed: repeated signal,88,23.7
+P325,Upstairs,removed: repeated signal,90,21.0
+P326,Upstairs,removed: repeated signal,72,20.6
+P327,Upstairs,removed: repeated signal,89,17.6
+P122,Upstairs,removed: repeated signal,91,19.1
+P328,Upstairs,removed: repeated signal,85,14.0
+P329,Upstairs,removed: repeated signal,92,15.9
+P330,Upstairs,removed: repeated signal,93,10.7
+P331,Upstairs,removed: repeated signal,94,65.1
+P332,Upstairs,removed: repeated signal,95,14.2
+P333,Upstairs,removed: repeated signal,96,52.5
+P334,Upstairs,removed: repeated signal,97,24.8
+P335,Upstairs,removed: repeated signal,98,17.7
+P336,Upstairs,removed: repeated signal,85,16.0
+P195,Upstairs,removed: repeated signal,82,19.9
+P252,Upstairs,removed: repeated signal,82,22.1
+P337,Upstairs,removed: repeated signal,86,21.7
+P338,Upstairs,removed: repeated signal,82,22.5
+P339,Upstairs,removed: repeated signal,87,16.8
+P307,Upstairs,removed: repeated signal,99,16.3
+P340,Upstairs,removed: repeated signal,73,12.7
+P341,Upstairs,removed: repeated signal,74,22.7
+P342,Upstairs,removed: repeated signal,75,18.6
+P343,Upstairs,removed: repeated signal,76,24.4
+P344,Upstairs,removed: repeated signal,77,21.2
+P345,Upstairs,removed: repeated signal,75,20.0
+P346,Upstairs,removed: repeated signal,76,24.9
+P347,Upstairs,removed: repeated signal,87,17.7
+P348,Upstairs,removed: repeated signal,75,15.7
+P349,Upstairs,removed: repeated signal,78,19.2
+P350,Upstairs,removed: repeated signal,79,14.5
+P088,Upstairs,removed: repeated signal,81,15.6
+P337,Upstairs,removed: repeated signal,71,55.6
+P351,Upstairs,removed: repeated signal,82,20.9
+P352,Upstairs,removed: repeated signal,83,22.2
+P353,Upstairs,removed: repeated signal,84,15.2
+P354,Upstairs,removed: repeated signal,85,13.7
+P328,Upstairs,removed: repeated signal,86,24.0
+P355,Upstairs,removed: repeated signal,88,27.7
+P356,Upstairs,removed: repeated signal,87,15.7
+P357,Upstairs,removed: repeated signal,88,30.4
+P324,Upstairs,removed: repeated signal,90,20.7
+P358,Upstairs,removed: repeated signal,72,21.7
+P359,Upstairs,removed: repeated signal,80,15.1
+P360,Upstairs,removed: repeated signal,89,15.7
+P361,Upstairs,removed: repeated signal,91,17.3
+P362,Upstairs,removed: repeated signal,92,16.8
+P363,Upstairs,removed: repeated signal,93,11.3
+P364,Upstairs,removed: repeated signal,94,58.5
+P365,Upstairs,removed: repeated signal,90,21.6
+P366,Upstairs,removed: repeated signal,95,16.8
+P367,Upstairs,removed: repeated signal,96,47.7
+P368,Upstairs,removed: repeated signal,97,24.5
+P261,Upstairs,removed: repeated signal,98,15.5
+P369,Upstairs,removed: repeated signal,85,14.0
+P066,Upstairs,removed: repeated signal,82,23.3
+P370,Upstairs,removed: repeated signal,82,22.3
+P302,Upstairs,removed: repeated signal,82,18.4
+P371,Upstairs,removed: repeated signal,87,17.8
+P372,Upstairs,removed: repeated signal,99,13.1
+P027,Upstairs,removed: repeated signal,100,31.2
+P007,Upstairs,removed: too short or repeated rows,,0.4
+P015,Upstairs,removed: too short or repeated rows,,22.2
+P137,Upstairs,removed: repeated signal,138,2.5
+P138,Upstairs,removed: repeated signal,139,2.5
+P136,Upstairs,removed: repeated signal,138,2.5
+P136,Upstairs,removed: repeated signal,139,2.5
+P040,Downstairs,removed: repeated signal,101,28.2
+P197,Downstairs,removed: repeated signal,102,29.0
+P373,Downstairs,removed: repeated signal,103,22.9
+P374,Downstairs,removed: repeated signal,102,28.2
+P375,Downstairs,removed: repeated signal,104,16.5
+P110,Downstairs,removed: repeated signal,105,71.1
+P376,Downstairs,removed: repeated signal,106,16.7
+P377,Downstairs,removed: repeated signal,107,17.6
+P378,Downstairs,removed: repeated signal,108,18.0
+P229,Downstairs,removed: repeated signal,109,15.3
+P379,Downstairs,removed: repeated signal,110,15.3
+P380,Downstairs,removed: repeated signal,111,14.6
+P197,Downstairs,removed: repeated signal,112,30.8
+P381,Downstairs,removed: repeated signal,113,23.7
+P382,Downstairs,removed: repeated signal,101,25.4
+P383,Downstairs,removed: repeated signal,114,15.4
+P384,Downstairs,removed: repeated signal,115,18.8
+P385,Downstairs,removed: repeated signal,116,23.3
+P386,Downstairs,removed: repeated signal,117,17.0
+P340,Downstairs,removed: repeated signal,118,13.3
+P387,Downstairs,removed: repeated signal,119,20.4
+P388,Downstairs,removed: repeated signal,120,21.1
+P389,Downstairs,removed: repeated signal,121,20.7
+P104,Downstairs,removed: repeated signal,122,22.8
+P343,Downstairs,removed: repeated signal,123,47.8
+P299,Downstairs,removed: repeated signal,123,41.6
+P390,Downstairs,removed: repeated signal,124,17.2
+P391,Downstairs,removed: repeated signal,124,21.3
+P392,Downstairs,removed: repeated signal,124,20.7
+P393,Downstairs,removed: repeated signal,123,49.6
+P275,Downstairs,removed: repeated signal,125,15.3
+P273,Downstairs,removed: repeated signal,126,18.9
+P066,Downstairs,removed: repeated signal,124,20.3
+P372,Downstairs,removed: repeated signal,127,40.8
+P104,Downstairs,removed: repeated signal,128,25.3
+P394,Downstairs,removed: repeated signal,101,28.7
+P395,Downstairs,removed: repeated signal,113,19.0
+P396,Downstairs,removed: repeated signal,129,25.3
+P144,Downstairs,removed: repeated signal,130,21.8
+P397,Downstairs,removed: repeated signal,131,15.5
+P398,Downstairs,removed: repeated signal,132,20.8
+P399,Downstairs,removed: repeated signal,120,23.1
+P370,Downstairs,removed: repeated signal,121,23.4
+P361,Downstairs,removed: repeated signal,133,28.2
+P400,Downstairs,removed: repeated signal,102,26.7
+P125,Downstairs,removed: repeated signal,103,25.5
+P401,Downstairs,removed: repeated signal,112,24.9
+P402,Downstairs,removed: repeated signal,122,18.6
+P403,Downstairs,removed: repeated signal,128,22.7
+P404,Downstairs,removed: repeated signal,103,22.5
+P405,Downstairs,removed: repeated signal,102,29.1
+P406,Downstairs,removed: repeated signal,104,18.3
+P407,Downstairs,removed: repeated signal,105,72.2
+P408,Downstairs,removed: repeated signal,106,16.5
+P399,Downstairs,removed: repeated signal,107,14.5
+P327,Downstairs,removed: repeated signal,108,18.2
+P197,Downstairs,removed: repeated signal,102,29.0
+P378,Downstairs,removed: repeated signal,109,15.3
+P304,Downstairs,removed: repeated signal,110,13.7
+P409,Downstairs,removed: repeated signal,111,15.7
+P410,Downstairs,removed: repeated signal,113,22.2
+P336,Downstairs,removed: repeated signal,101,27.7
+P411,Downstairs,removed: repeated signal,114,17.6
+P412,Downstairs,removed: repeated signal,115,18.8
+P413,Downstairs,removed: repeated signal,116,22.9
+P414,Downstairs,removed: repeated signal,117,18.0
+P265,Downstairs,removed: repeated signal,118,13.5
+P059,Downstairs,removed: repeated signal,104,18.3
+P177,Downstairs,removed: repeated signal,119,19.6
+P415,Downstairs,removed: repeated signal,120,27.8
+P416,Downstairs,removed: repeated signal,121,21.0
+P417,Downstairs,removed: repeated signal,123,46.4
+P418,Downstairs,removed: repeated signal,123,48.2
+P419,Downstairs,removed: repeated signal,124,20.2
+P420,Downstairs,removed: repeated signal,124,21.6
+P421,Downstairs,removed: repeated signal,124,18.5
+P422,Downstairs,removed: repeated signal,123,49.3
+P421,Downstairs,removed: repeated signal,125,14.7
+P423,Downstairs,removed: repeated signal,105,76.6
+P424,Downstairs,removed: repeated signal,126,19.6
+P231,Downstairs,removed: repeated signal,124,17.1
+P425,Downstairs,removed: repeated signal,127,42.1
+P060,Downstairs,removed: repeated signal,106,17.7
+P001,Downstairs,removed: repeated signal,107,18.1
+P040,Downstairs,removed: repeated signal,113,24.6
+P001,Downstairs,removed: repeated signal,108,18.3
+P001,Downstairs,removed: repeated signal,109,17.1
+P001,Downstairs,removed: repeated signal,110,15.7
+P061,Downstairs,removed: repeated signal,111,15.8
+P426,Downstairs,removed: repeated signal,113,24.6
+P426,Downstairs,removed: repeated signal,101,28.2
+P062,Downstairs,removed: repeated signal,114,17.8
+P062,Downstairs,removed: repeated signal,115,21.0
+P062,Downstairs,removed: repeated signal,116,23.3
+P064,Downstairs,removed: repeated signal,117,18.7
+P040,Downstairs,removed: repeated signal,129,25.9
+P064,Downstairs,removed: repeated signal,118,14.5
+P064,Downstairs,removed: repeated signal,119,23.8
+P427,Downstairs,removed: repeated signal,120,25.9
+P427,Downstairs,removed: repeated signal,121,24.5
+P295,Downstairs,removed: repeated signal,123,47.9
+P295,Downstairs,removed: repeated signal,123,48.0
+P296,Downstairs,removed: repeated signal,124,20.6
+P296,Downstairs,removed: repeated signal,124,20.8
+P061,Downstairs,removed: repeated signal,124,20.6
+P295,Downstairs,removed: repeated signal,123,47.9
+P030,Downstairs,removed: repeated signal,130,23.4
+P065,Downstairs,removed: repeated signal,125,17.1
+P065,Downstairs,removed: repeated signal,126,20.1
+P061,Downstairs,removed: repeated signal,124,20.6
+P292,Downstairs,removed: repeated signal,127,46.8
+P428,Downstairs,removed: repeated signal,101,26.7
+P127,Downstairs,removed: repeated signal,113,22.0
+P349,Downstairs,removed: repeated signal,129,23.5
+P429,Downstairs,removed: repeated signal,130,19.3
+P430,Downstairs,removed: repeated signal,131,15.9
+P431,Downstairs,removed: repeated signal,132,23.8
+P196,Downstairs,removed: repeated signal,131,16.3
+P432,Downstairs,removed: repeated signal,120,21.4
+P433,Downstairs,removed: repeated signal,121,21.9
+P434,Downstairs,removed: repeated signal,133,26.7
+P435,Downstairs,removed: repeated signal,102,26.3
+P436,Downstairs,removed: repeated signal,127,44.0
+P350,Downstairs,removed: repeated signal,112,27.7
+P402,Downstairs,removed: repeated signal,122,21.1
+P437,Downstairs,removed: repeated signal,128,21.5
+P438,Downstairs,removed: repeated signal,103,27.9
+P054,Downstairs,removed: repeated signal,102,24.1
+P196,Downstairs,removed: repeated signal,132,25.4
+P359,Downstairs,removed: repeated signal,104,17.5
+P389,Downstairs,removed: repeated signal,105,70.5
+P439,Downstairs,removed: repeated signal,106,16.1
+P440,Downstairs,removed: repeated signal,107,16.6
+P441,Downstairs,removed: repeated signal,108,16.4
+P442,Downstairs,removed: repeated signal,109,14.5
+P098,Downstairs,removed: repeated signal,110,14.7
+P443,Downstairs,removed: repeated signal,111,13.9
+P225,Downstairs,removed: repeated signal,113,19.6
+P128,Downstairs,removed: repeated signal,101,26.4
+P030,Downstairs,removed: repeated signal,120,25.7
+P444,Downstairs,removed: repeated signal,114,16.0
+P445,Downstairs,removed: repeated signal,115,20.5
+P413,Downstairs,removed: repeated signal,116,24.0
+P386,Downstairs,removed: repeated signal,117,16.4
+P446,Downstairs,removed: repeated signal,118,13.4
+P447,Downstairs,removed: repeated signal,119,21.5
+P448,Downstairs,removed: repeated signal,120,25.7
+P083,Downstairs,removed: repeated signal,121,23.6
+P449,Downstairs,removed: repeated signal,123,48.1
+P310,Downstairs,removed: repeated signal,123,42.9
+P030,Downstairs,removed: repeated signal,121,24.3
+P450,Downstairs,removed: repeated signal,124,19.5
+P451,Downstairs,removed: repeated signal,124,18.7
+P452,Downstairs,removed: repeated signal,124,20.4
+P453,Downstairs,removed: repeated signal,123,46.1
+P238,Downstairs,removed: repeated signal,125,17.4
+P454,Downstairs,removed: repeated signal,126,21.1
+P308,Downstairs,removed: repeated signal,124,19.4
+P191,Downstairs,removed: repeated signal,101,23.1
+P455,Downstairs,removed: repeated signal,113,24.3
+P202,Downstairs,removed: repeated signal,129,27.4
+P197,Downstairs,removed: repeated signal,133,28.9
+P456,Downstairs,removed: repeated signal,130,23.0
+P155,Downstairs,removed: repeated signal,131,12.9
+P457,Downstairs,removed: repeated signal,132,24.2
+P322,Downstairs,removed: repeated signal,120,23.7
+P316,Downstairs,removed: repeated signal,121,23.6
+P458,Downstairs,removed: repeated signal,133,25.7
+P032,Downstairs,removed: repeated signal,102,28.6
+P459,Downstairs,removed: repeated signal,112,26.9
+P460,Downstairs,removed: repeated signal,122,20.9
+P461,Downstairs,removed: repeated signal,128,25.4
+P136,Downstairs,removed: repeated signal,140,2.5
+P136,Downstairs,removed: repeated signal,141,2.5
+P007,Downstairs,removed: too short or repeated rows,,0.4
+P137,Downstairs,removed: repeated signal,140,2.5
+P138,Downstairs,removed: repeated signal,141,2.5
+P027,Running,removed: repeated signal,100,31.2
+P136,Running,removed: repeated signal,142,2.5
+P136,Running,removed: repeated signal,143,2.5
+P137,Running,removed: repeated signal,142,2.5
+P138,Running,removed: repeated signal,143,2.5
