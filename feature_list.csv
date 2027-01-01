@@ -1,0 +1,68 @@
+feature,type,signal,meaning
+x_mean,time,x axis,mean
+x_std,time,x axis,std
+x_min,time,x axis,min
+x_max,time,x axis,max
+x_range,time,x axis,range
+x_rms,time,x axis,rms
+x_median,time,x axis,median
+x_iqr,time,x axis,iqr
+x_skewness,time,x axis,skewness
+x_kurtosis,time,x axis,kurtosis
+x_zero_crossing_rate,time,x axis,zero crossing rate
+x_dominant_frequency,frequency,x axis,dominant frequency
+x_spectral_energy,frequency,x axis,spectral energy
+x_spectral_entropy,frequency,x axis,spectral entropy
+x_energy_0_3hz,frequency,x axis,energy 0 3hz
+x_energy_3_10hz,frequency,x axis,energy 3 10hz
+y_mean,time,y axis,mean
+y_std,time,y axis,std
+y_min,time,y axis,min
+y_max,time,y axis,max
+y_range,time,y axis,range
+y_rms,time,y axis,rms
+y_median,time,y axis,median
+y_iqr,time,y axis,iqr
+y_skewness,time,y axis,skewness
+y_kurtosis,time,y axis,kurtosis
+y_zero_crossing_rate,time,y axis,zero crossing rate
+y_dominant_frequency,frequency,y axis,dominant frequency
+y_spectral_energy,frequency,y axis,spectral energy
+y_spectral_entropy,frequency,y axis,spectral entropy
+y_energy_0_3hz,frequency,y axis,energy 0 3hz
+y_energy_3_10hz,frequency,y axis,energy 3 10hz
+z_mean,time,z axis,mean
+z_std,time,z axis,std
+z_min,time,z axis,min
+z_max,time,z axis,max
+z_range,time,z axis,range
+z_rms,time,z axis,rms
+z_median,time,z axis,median
+z_iqr,time,z axis,iqr
+z_skewness,time,z axis,skewness
+z_kurtosis,time,z axis,kurtosis
+z_zero_crossing_rate,time,z axis,zero crossing rate
+z_dominant_frequency,frequency,z axis,dominant frequency
+z_spectral_energy,frequency,z axis,spectral energy
+z_spectral_entropy,frequency,z axis,spectral entropy
+z_energy_0_3hz,frequency,z axis,energy 0 3hz
+z_energy_3_10hz,frequency,z axis,energy 3 10hz
+mag_mean,time,magnitude,mean
+mag_std,time,magnitude,std
+mag_min,time,magnitude,min
+mag_max,time,magnitude,max
+mag_range,time,magnitude,range
+mag_rms,time,magnitude,rms
+mag_median,time,magnitude,median
+mag_iqr,time,magnitude,iqr
+mag_skewness,time,magnitude,skewness
+mag_kurtosis,time,magnitude,kurtosis
+mag_zero_crossing_rate,time,magnitude,zero crossing rate
+mag_dominant_frequency,frequency,magnitude,dominant frequency
+mag_spectral_energy,frequency,magnitude,spectral energy
+mag_spectral_entropy,frequency,magnitude,spectral entropy
+mag_energy_0_3hz,frequency,magnitude,energy 0 3hz
+mag_energy_3_10hz,frequency,magnitude,energy 3 10hz
+corr_xy,between axes,"x, y, z",correlation x-y
+corr_xz,between axes,"x, y, z",correlation x-z
+corr_yz,between axes,"x, y, z",correlation y-z
